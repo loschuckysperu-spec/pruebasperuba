@@ -1,0 +1,17 @@
+{
+  "name": "panel-imagenes-cloudinary-mongodb",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Panel profesional para administrar pares de imágenes con Cloudinary y MongoDB Atlas, preparado para despliegue automático en Vercel.",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "npx vercel dev"
+  },
+  "dependencies": {
+    "cloudinary": "^2.7.0",
+    "mongoose": "^8.16.0"
+  }
+}
